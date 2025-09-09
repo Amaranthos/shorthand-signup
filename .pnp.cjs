@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* eslint-disable */
+ 
 // @ts-nocheck
 "use strict";
 
@@ -33,9 +33,12 @@ const RAW_RUNTIME_STATE =
           ["@types/react-dom", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:19.1.9"],\
           ["@vitejs/plugin-react", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:5.0.2"],\
           ["eslint", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:9.35.0"],\
+          ["eslint-config-prettier", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:10.1.8"],\
+          ["eslint-plugin-prettier", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:5.5.4"],\
           ["eslint-plugin-react-hooks", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:5.2.0"],\
           ["eslint-plugin-react-refresh", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:0.4.20"],\
           ["globals", "npm:16.3.0"],\
+          ["prettier", "npm:3.6.2"],\
           ["react", "npm:19.1.1"],\
           ["react-dom", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:19.1.1"],\
           ["shorthand-signup", "workspace:."],\
@@ -833,6 +836,15 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/@pkgjs-parseargs-npm-0.11.0-cd2a3fe948-5bd7576bb1.zip/node_modules/@pkgjs/parseargs/",\
         "packageDependencies": [\
           ["@pkgjs/parseargs", "npm:0.11.0"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@pkgr/core", [\
+      ["npm:0.2.9", {\
+        "packageLocation": "./.yarn/cache/@pkgr-core-npm-0.2.9-c65fc09be3-ac8e4e8138.zip/node_modules/@pkgr/core/",\
+        "packageDependencies": [\
+          ["@pkgr/core", "npm:0.2.9"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -1873,6 +1885,60 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["eslint-config-prettier", [\
+      ["npm:10.1.8", {\
+        "packageLocation": "./.yarn/cache/eslint-config-prettier-npm-10.1.8-c1c834370f-e1bcfadc9e.zip/node_modules/eslint-config-prettier/",\
+        "packageDependencies": [\
+          ["eslint-config-prettier", "npm:10.1.8"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:10.1.8", {\
+        "packageLocation": "./.yarn/__virtual__/eslint-config-prettier-virtual-c3bc2dd89a/0/cache/eslint-config-prettier-npm-10.1.8-c1c834370f-e1bcfadc9e.zip/node_modules/eslint-config-prettier/",\
+        "packageDependencies": [\
+          ["@types/eslint", null],\
+          ["eslint", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:9.35.0"],\
+          ["eslint-config-prettier", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:10.1.8"]\
+        ],\
+        "packagePeers": [\
+          "@types/eslint",\
+          "eslint"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["eslint-plugin-prettier", [\
+      ["npm:5.5.4", {\
+        "packageLocation": "./.yarn/cache/eslint-plugin-prettier-npm-5.5.4-401c52477f-5cc780e0ab.zip/node_modules/eslint-plugin-prettier/",\
+        "packageDependencies": [\
+          ["eslint-plugin-prettier", "npm:5.5.4"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:5.5.4", {\
+        "packageLocation": "./.yarn/__virtual__/eslint-plugin-prettier-virtual-2bc506dd20/0/cache/eslint-plugin-prettier-npm-5.5.4-401c52477f-5cc780e0ab.zip/node_modules/eslint-plugin-prettier/",\
+        "packageDependencies": [\
+          ["@types/eslint", null],\
+          ["@types/eslint-config-prettier", null],\
+          ["@types/prettier", null],\
+          ["eslint", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:9.35.0"],\
+          ["eslint-config-prettier", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:10.1.8"],\
+          ["eslint-plugin-prettier", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:5.5.4"],\
+          ["prettier", "npm:3.6.2"],\
+          ["prettier-linter-helpers", "npm:1.0.0"],\
+          ["synckit", "npm:0.11.11"]\
+        ],\
+        "packagePeers": [\
+          "@types/eslint-config-prettier",\
+          "@types/eslint",\
+          "@types/prettier",\
+          "eslint-config-prettier",\
+          "eslint",\
+          "prettier"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["eslint-plugin-react-hooks", [\
       ["npm:5.2.0", {\
         "packageLocation": "./.yarn/cache/eslint-plugin-react-hooks-npm-5.2.0-1c4af50caf-1c8d50fa59.zip/node_modules/eslint-plugin-react-hooks/",\
@@ -2008,6 +2074,15 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/fast-deep-equal-npm-3.1.3-790edcfcf5-40dedc862e.zip/node_modules/fast-deep-equal/",\
         "packageDependencies": [\
           ["fast-deep-equal", "npm:3.1.3"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["fast-diff", [\
+      ["npm:1.3.0", {\
+        "packageLocation": "./.yarn/cache/fast-diff-npm-1.3.0-9f19e3b743-5c19af237e.zip/node_modules/fast-diff/",\
+        "packageDependencies": [\
+          ["fast-diff", "npm:1.3.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -2873,6 +2948,25 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["prettier", [\
+      ["npm:3.6.2", {\
+        "packageLocation": "./.yarn/unplugged/prettier-npm-3.6.2-2668152203/node_modules/prettier/",\
+        "packageDependencies": [\
+          ["prettier", "npm:3.6.2"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["prettier-linter-helpers", [\
+      ["npm:1.0.0", {\
+        "packageLocation": "./.yarn/cache/prettier-linter-helpers-npm-1.0.0-6925131a7e-81e0027d73.zip/node_modules/prettier-linter-helpers/",\
+        "packageDependencies": [\
+          ["fast-diff", "npm:1.3.0"],\
+          ["prettier-linter-helpers", "npm:1.0.0"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["proc-log", [\
       ["npm:5.0.0", {\
         "packageLocation": "./.yarn/cache/proc-log-npm-5.0.0-405173f9b4-bbe5edb944.zip/node_modules/proc-log/",\
@@ -3083,9 +3177,12 @@ const RAW_RUNTIME_STATE =
           ["@types/react-dom", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:19.1.9"],\
           ["@vitejs/plugin-react", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:5.0.2"],\
           ["eslint", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:9.35.0"],\
+          ["eslint-config-prettier", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:10.1.8"],\
+          ["eslint-plugin-prettier", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:5.5.4"],\
           ["eslint-plugin-react-hooks", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:5.2.0"],\
           ["eslint-plugin-react-refresh", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:0.4.20"],\
           ["globals", "npm:16.3.0"],\
+          ["prettier", "npm:3.6.2"],\
           ["react", "npm:19.1.1"],\
           ["react-dom", "virtual:2688f90b1452bde13a37959fe3944d22f67aef32fbbfd3a8a0b0e95e7fa2beb01d10a7a44b6f7a72205970f827dc3bfb21fc5e8c153e9f51332312d7e758a241#npm:19.1.1"],\
           ["shorthand-signup", "workspace:."],\
@@ -3211,6 +3308,16 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["has-flag", "npm:4.0.0"],\
           ["supports-color", "npm:7.2.0"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["synckit", [\
+      ["npm:0.11.11", {\
+        "packageLocation": "./.yarn/cache/synckit-npm-0.11.11-415ad819d7-f076149595.zip/node_modules/synckit/",\
+        "packageDependencies": [\
+          ["@pkgr/core", "npm:0.2.9"],\
+          ["synckit", "npm:0.11.11"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -10159,7 +10266,7 @@ function arg(
 		}
 
 		if (wholeArg.length > 1 && wholeArg[0] === '-') {
-			/* eslint-disable operator-linebreak */
+			 
 			const separatedArguments =
 				wholeArg[1] === '-' || wholeArg.length === 2
 					? [wholeArg]
@@ -10167,7 +10274,7 @@ function arg(
 							.slice(1)
 							.split('')
 							.map((a) => `-${a}`);
-			/* eslint-enable operator-linebreak */
+			 
 
 			for (let j = 0; j < separatedArguments.length; j++) {
 				const arg = separatedArguments[j];
@@ -10210,7 +10317,7 @@ function arg(
 							!(
 								argv[i + 1].match(/^-?\d*(\.(?=\d))?\d*$/) &&
 								(type === Number ||
-									// eslint-disable-next-line no-undef
+									 
 									(typeof BigInt !== 'undefined' && type === BigInt))
 							))
 					) {

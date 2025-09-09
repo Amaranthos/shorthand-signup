@@ -104,4 +104,10 @@ Once your repository is ready, add @ckortekaas and @nathanhoad and let us know v
 
 ## Notes
 
-...add any notes here that you want to share... 
+Design remains fairly simple but consistent, but supports dark/light themes.
+Form fields could be added or removed without to much further effort, and there's opportunity to build custom inputs as needed - though types needs tweaking to get a good dev experience.
+
+Some library choices:
+- react-hook-form for managing errors states of the fields
+- tailwindcss & @headlessui/react to provide some smoothly working inputs with a11y built in - these integrated with react-hook-form without too much effort
+- vite as a modern & fast bundler & dev server with hot reloading - could add vitest and use the same config for running unittest (@testing-library/react preferred)

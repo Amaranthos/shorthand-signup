@@ -1,12 +1,13 @@
 @import "tailwindcss";
 
+/* TODO: We could allow users to toggle themes with this custom variant applied as class to the root node */
+/* @custom-variant dark (&:where(.dark, .dark *)); */
+
 body {
-  height: 100vh;
   margin: 0;
 }
 
 #root {
   width: 100%;
-  height: 100%;
   margin: 0 auto;
 }
